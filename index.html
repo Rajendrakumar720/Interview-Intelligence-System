@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>InterviewAI Pro</title>
+<link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<!-- navbar -->
+<nav>
+    <h2>Interview With Artificial Intelligence</h2>
+    <div>
+        <span id="welcomeUser"></span>
+        <button id="darkModeBtn">🌙</button>
+        <button id="loginBtn">Login</button>
+        <button id="signupBtn">Sign Up</button>
+        <button id="logoutBtn" style="display:none;">Logout</button>
+    </div>
+    
+</nav>
+
+<!-- hero -->
+<section class="hero">
+    <h1>Practice Interviews with AI Feedback</h1>
+    <p>Improve your confidence with real-time evaluation</p>
+    <button id="startBtn">Start Practice</button>
+</section>
+
+
+<section class="login-box" id="loginBox">
+
+    <h3>Login</h3>
+    
+    <input type="email" id="loginEmail" placeholder="Enter Email">
+    
+    <input type="password" id="loginPassword" placeholder="Enter Password">
+    
+    <button id="loginSubmit">Login</button>
+    
+    </section>
+
+
+<section class="signup-box" id="signupBox">
+
+    <h3>Sign Up</h3>
+    
+    <input type="email" id="signupEmail" placeholder="Enter Email">
+    
+    <input type="password" id="signupPassword" placeholder="Enter Password">
+    
+    <button id="signupSubmit">Register</button>
+    
+    </section><section class="signup-box" id="signupBox">
+
+<h3>Sign Up</h3>
+
+<input type="email" id="signupEmail" placeholder="Enter Email">
+
+<input type="password" id="signupPassword" placeholder="Enter Password">
+
+<button id="signupSubmit">Register</button>
+
+</section>
+
+<!-- interview section -->
+<section class="interview-box" id="interviewSection">
+
+    <h2>Interview Question</h2>
+
+    <!-- Category -->
+    <select id="categorySelect">
+        <option value="frontend">Frontend</option>
+        <option value="backend">Backend</option>
+        <option value="hr">HR</option>
+    </select>
+
+    <p id="questionText"></p>
+
+    <!-- Timer + Score + Accuracy -->
+    <div class="top-bar">
+        <span>⏳ Time: <span id="timer">60</span>s</span>
+        <span>⭐ Score: <span id="score">0</span></span>
+        <span>📊 Accuracy: <span id="accuracy">0%</span></span>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <textarea id="answerBox" placeholder="Type your answer here..."></textarea>
+
+    <button id="submitBtn">Submit Answer</button>
+    <button id="nextBtn">Next Question</button>
+
+    <div class="feedback">
+        <p id="feedbackText"></p>
+    </div>
+
+    
+    <div class="dashboard-mini">
+        <h3>Performance</h3>
+        <div class="score-bar-container">
+            <div class="score-bar" id="scoreBar"></div>
+        </div>
+    </div>
+
+    
+    <div class="history">
+        <h3>Your History</h3>
+        <ul id="historyList"></ul>
+    </div>
+
+</section>
+
+
+<footer style="text-align:center; padding:20px; margin-top:40px;">
+    <p>© 2026 InterviewAI Pro | Built by Rajendra</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
